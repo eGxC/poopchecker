@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "GoPoop",
+    "tagline": "ติดตามการขับถ่าย เข้าใจสุขภาพลำไส้ของคุณ"
+  },
+  "auth": {
+    "signIn": "เข้าสู่ระบบ",
+    "signUp": "สมัครสมาชิก",
+    "email": "อีเมล",
+    "password": "รหัสผ่าน",
+    "rememberMe": "จดจำฉัน",
+    "forgotPassword": "ลืมรหัสผ่าน?",
+    "dontHaveAccount": "ยังไม่มีบัญชี?",
+    "alreadyHaveAccount": "มีบัญชีอยู่แล้ว?",
+    "orLoginWith": "หรือเข้าสู่ระบบด้วย",
+    "google": "Google",
+    "apple": "Apple",
+    "logInToAccess": "เข้าสู่ระบบเพื่อใช้งานบัญชีของคุณ"
+  },
+  "dashboard": {
+    "hello": "สวัสดี {{name}}",
+    "weekLabel": "สัปดาห์ที่ {{week}}",
+    "periodPhase": "ช่วงประจำเดือน",
+    "fertileWindow": "ช่วงไข่ตก"
+  },
+  "categories": {
+    "title": "หมวดหมู่",
+    "sexAndSexDrive": "เซ็กส์และความต้องการทางเพศ",
+    "didntHaveSex": "ไม่มีเซ็กส์",
+    "protectedSex": "มีการป้องกัน",
+    "unprotectedSex": "ไม่มีการป้องกัน",
+    "highSexDrive": "ความต้องการสูง",
+    "lowSexDrive": "ความต้องการต่ำ",
+    "masturbations": "ช่วยตัวเอง"
+  },
+  "mood": {
+    "title": "อารมณ์",
+    "happy": "มีความสุข",
+    "energetic": "กระปรี้กระเปร่า",
+    "calm": "สงบ",
+    "frisky": "ร่าเริง",
+    "moodSwings": "อารมณ์แปรปรวน",
+    "irritated": "หงุดหงิด",
+    "sad": "เศร้า",
+    "anxious": "กังวล",
+    "depressed": "ซึมเศร้า",
+    "feelingGuilty": "รู้สึกผิด",
+    "confused": "สับสน",
+    "apply": "ยืนยัน"
+  },
+  "poop": {
+    "recordTitle": "บันทึกการขับถ่าย",
+    "bristolType": "มาตรฐาน Bristol Stool",
+    "color": "สี",
+    "feeling": "รู้สึกอย่างไร?",
+    "notes": "หมายเหตุ (ไม่บังคับ)",
+    "save": "บันทึก",
+    "cancel": "ยกเลิก",
+    "easy": "ง่าย",
+    "normal": "ปกติ",
+    "painful": "ยาก",
+    "incomplete": "ไม่สมบูรณ์"
+  },
+  "bristol": {
+    "type1": "ก้อนแข็งแยกกัน",
+    "type2": "รูปไส้กรอกแต่เป็นก้อน",
+    "type3": "รูปไส้กรอกมีรอยแตก",
+    "type4": "เรียบและนุ่ม",
+    "type5": "ก้อนนุ่ม",
+    "type6": "เป็นชิ้นนุ่ม",
+    "type7": "เหลวเหมือนน้ำ"
+  },
+  "common": {
+    "save": "บันทึก",
+    "cancel": "ยกเลิก",
+    "delete": "ลบ",
+    "edit": "แก้ไข",
+    "search": "ค้นหา",
+    "loading": "กำลังโหลด...",
+    "error": "ข้อผิดพลาด",
+    "success": "สำเร็จ"
+  }
+}

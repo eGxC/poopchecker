@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "GoPoop",
+    "tagline": "Track your poop, understand your gut health"
+  },
+  "auth": {
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "email": "Email",
+    "password": "Password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "dontHaveAccount": "Don't have an account?",
+    "alreadyHaveAccount": "Already have an account?",
+    "orLoginWith": "or login with",
+    "google": "Google",
+    "apple": "Apple",
+    "logInToAccess": "Log in to access your account"
+  },
+  "dashboard": {
+    "hello": "Hello, {{name}}",
+    "weekLabel": "Week {{week}}",
+    "periodPhase": "Period phase",
+    "fertileWindow": "Fertile window"
+  },
+  "categories": {
+    "title": "Categories",
+    "sexAndSexDrive": "Sex and sex drive",
+    "didntHaveSex": "Didn't have sex",
+    "protectedSex": "Protected sex",
+    "unprotectedSex": "Unprotected sex",
+    "highSexDrive": "High sex drive",
+    "lowSexDrive": "Low sex drive",
+    "masturbations": "Masturbations"
+  },
+  "mood": {
+    "title": "Mood",
+    "happy": "Happy",
+    "energetic": "Energetic",
+    "calm": "Calm",
+    "frisky": "Frisky",
+    "moodSwings": "Mood swings",
+    "irritated": "Irritated",
+    "sad": "Sad",
+    "anxious": "Anxious",
+    "depressed": "Depressed",
+    "feelingGuilty": "Feeling guilty",
+    "confused": "Confused",
+    "apply": "Apply"
+  },
+  "poop": {
+    "recordTitle": "Record Your Poop",
+    "bristolType": "Bristol Stool Type",
+    "color": "Color",
+    "feeling": "How did it feel?",
+    "notes": "Notes (optional)",
+    "save": "Save Record",
+    "cancel": "Cancel",
+    "easy": "Easy",
+    "normal": "Normal",
+    "painful": "Painful",
+    "incomplete": "Incomplete"
+  },
+  "bristol": {
+    "type1": "Separate hard lumps",
+    "type2": "Sausage-shaped but lumpy",
+    "type3": "Like a sausage with cracks",
+    "type4": "Smooth and soft",
+    "type5": "Soft blobs with clear edges",
+    "type6": "Fluffy pieces, mushy",
+    "type7": "Watery, no solid pieces"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  }
+}

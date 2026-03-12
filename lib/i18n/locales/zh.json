@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "GoPoop",
+    "tagline": "记录排便，了解肠道健康"
+  },
+  "auth": {
+    "signIn": "登录",
+    "signUp": "注册",
+    "email": "邮箱",
+    "password": "密码",
+    "rememberMe": "记住我",
+    "forgotPassword": "忘记密码？",
+    "dontHaveAccount": "还没有账户？",
+    "alreadyHaveAccount": "已有账户？",
+    "orLoginWith": "或使用以下方式登录",
+    "google": "Google",
+    "apple": "Apple",
+    "logInToAccess": "登录以访问您的账户"
+  },
+  "dashboard": {
+    "hello": "你好，{{name}}",
+    "weekLabel": "第 {{week}} 周",
+    "periodPhase": "生理期阶段",
+    "fertileWindow": "排卵期"
+  },
+  "categories": {
+    "title": "类别",
+    "sexAndSexDrive": "性生活和性欲",
+    "didntHaveSex": "未发生性行为",
+    "protectedSex": "安全性行为",
+    "unprotectedSex": "无保护性行为",
+    "highSexDrive": "性欲高",
+    "lowSexDrive": "性欲低",
+    "masturbations": "自慰"
+  },
+  "mood": {
+    "title": "心情",
+    "happy": "开心",
+    "energetic": "精力充沛",
+    "calm": "平静",
+    "frisky": "活跃",
+    "moodSwings": "情绪波动",
+    "irritated": "烦躁",
+    "sad": "悲伤",
+    "anxious": "焦虑",
+    "depressed": "抑郁",
+    "feelingGuilty": "内疚",
+    "confused": "困惑",
+    "apply": "应用"
+  },
+  "poop": {
+    "recordTitle": "记录排便",
+    "bristolType": "布里斯托大便分类",
+    "color": "颜色",
+    "feeling": "感觉如何？",
+    "notes": "备注（可选）",
+    "save": "保存记录",
+    "cancel": "取消",
+    "easy": "轻松",
+    "normal": "正常",
+    "painful": "困难",
+    "incomplete": "不完全"
+  },
+  "bristol": {
+    "type1": "分离的硬块",
+    "type2": "香肠状但有块",
+    "type3": "香肠状有裂纹",
+    "type4": "光滑柔软",
+    "type5": "柔软的块状",
+    "type6": "松散的糊状",
+    "type7": "水样无固体"
+  },
+  "common": {
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除",
+    "edit": "编辑",
+    "search": "搜索",
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功"
+  }
+}

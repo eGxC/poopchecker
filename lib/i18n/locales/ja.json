@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "GoPoop",
+    "tagline": "排便を記録して、腸の健康を理解しよう"
+  },
+  "auth": {
+    "signIn": "ログイン",
+    "signUp": "登録",
+    "email": "メール",
+    "password": "パスワード",
+    "rememberMe": "ログイン状態を保持",
+    "forgotPassword": "パスワードをお忘れですか？",
+    "dontHaveAccount": "アカウントをお持ちでないですか？",
+    "alreadyHaveAccount": "すでにアカウントをお持ちですか？",
+    "orLoginWith": "または以下でログイン",
+    "google": "Google",
+    "apple": "Apple",
+    "logInToAccess": "アカウントにアクセスするにはログインしてください"
+  },
+  "dashboard": {
+    "hello": "こんにちは、{{name}}さん",
+    "weekLabel": "第{{week}}週",
+    "periodPhase": "生理期",
+    "fertileWindow": "排卵期"
+  },
+  "categories": {
+    "title": "カテゴリー",
+    "sexAndSexDrive": "性行為と性欲",
+    "didntHaveSex": "性行為なし",
+    "protectedSex": "避妊あり",
+    "unprotectedSex": "避妊なし",
+    "highSexDrive": "性欲高",
+    "lowSexDrive": "性欲低",
+    "masturbations": "自慰"
+  },
+  "mood": {
+    "title": "気分",
+    "happy": "幸せ",
+    "energetic": "元気",
+    "calm": "穏やか",
+    "frisky": "活発",
+    "moodSwings": "気分の変動",
+    "irritated": "イライラ",
+    "sad": "悲しい",
+    "anxious": "不安",
+    "depressed": "落ち込み",
+    "feelingGuilty": "罪悪感",
+    "confused": "混乱",
+    "apply": "適用"
+  },
+  "poop": {
+    "recordTitle": "排便を記録",
+    "bristolType": "ブリストル便形状スケール",
+    "color": "色",
+    "feeling": "どう感じましたか？",
+    "notes": "メモ（任意）",
+    "save": "記録を保存",
+    "cancel": "キャンセル",
+    "easy": "楽",
+    "normal": "普通",
+    "painful": "辛い",
+    "incomplete": "不完全"
+  },
+  "bristol": {
+    "type1": "分離した硬い塊",
+    "type2": "ソーセージ状だが塊",
+    "type3": "ソーセージ状でひび割れ",
+    "type4": "滑らかで柔らかい",
+    "type5": "柔らかい塊",
+    "type6": "ふわふわの断片",
+    "type7": "水様で固形なし"
+  },
+  "common": {
+    "save": "保存",
+    "cancel": "キャンセル",
+    "delete": "削除",
+    "edit": "編集",
+    "search": "検索",
+    "loading": "読み込み中...",
+    "error": "エラー",
+    "success": "成功"
+  }
+}

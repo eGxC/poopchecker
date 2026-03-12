@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "GoPoop",
+    "tagline": "Theo dõi việc đi vệ sinh, hiểu rõ sức khỏe đường ruột"
+  },
+  "auth": {
+    "signIn": "Đăng nhập",
+    "signUp": "Đăng ký",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "rememberMe": "Ghi nhớ đăng nhập",
+    "forgotPassword": "Quên mật khẩu?",
+    "dontHaveAccount": "Chưa có tài khoản?",
+    "alreadyHaveAccount": "Đã có tài khoản?",
+    "orLoginWith": "hoặc đăng nhập bằng",
+    "google": "Google",
+    "apple": "Apple",
+    "logInToAccess": "Đăng nhập để truy cập tài khoản"
+  },
+  "dashboard": {
+    "hello": "Xin chào, {{name}}",
+    "weekLabel": "Tuần {{week}}",
+    "periodPhase": "Giai đoạn kinh nguyệt",
+    "fertileWindow": "Thời kỳ dễ thụ thai"
+  },
+  "categories": {
+    "title": "Danh mục",
+    "sexAndSexDrive": "Tình dục và ham muốn",
+    "didntHaveSex": "Không quan hệ",
+    "protectedSex": "Có bảo vệ",
+    "unprotectedSex": "Không bảo vệ",
+    "highSexDrive": "Ham muốn cao",
+    "lowSexDrive": "Ham muốn thấp",
+    "masturbations": "Thủ dâm"
+  },
+  "mood": {
+    "title": "Tâm trạng",
+    "happy": "Vui vẻ",
+    "energetic": "Tràn đầy năng lượng",
+    "calm": "Bình tĩnh",
+    "frisky": "Phấn khích",
+    "moodSwings": "Thay đổi tâm trạng",
+    "irritated": "Khó chịu",
+    "sad": "Buồn",
+    "anxious": "Lo lắng",
+    "depressed": "Trầm cảm",
+    "feelingGuilty": "Cảm thấy tội lỗi",
+    "confused": "Bối rối",
+    "apply": "Áp dụng"
+  },
+  "poop": {
+    "recordTitle": "Ghi nhận đại tiện",
+    "bristolType": "Thang Bristol",
+    "color": "Màu sắc",
+    "feeling": "Cảm giác thế nào?",
+    "notes": "Ghi chú (tùy chọn)",
+    "save": "Lưu bản ghi",
+    "cancel": "Hủy",
+    "easy": "Dễ dàng",
+    "normal": "Bình thường",
+    "painful": "Khó khăn",
+    "incomplete": "Chưa hoàn toàn"
+  },
+  "bristol": {
+    "type1": "Cục cứng riêng lẻ",
+    "type2": "Hình xúc xích nhưng cục",
+    "type3": "Hình xúc xích có vết nứt",
+    "type4": "Mịn và mềm",
+    "type5": "Từng cục mềm",
+    "type6": "Dạng bột nhão",
+    "type7": "Lỏng như nước"
+  },
+  "common": {
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "delete": "Xóa",
+    "edit": "Sửa",
+    "search": "Tìm kiếm",
+    "loading": "Đang tải...",
+    "error": "Lỗi",
+    "success": "Thành công"
+  }
+}

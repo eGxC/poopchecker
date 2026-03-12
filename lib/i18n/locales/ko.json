@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "GoPoop",
+    "tagline": "배변 기록으로 장 건강을 관리하세요"
+  },
+  "auth": {
+    "signIn": "로그인",
+    "signUp": "회원가입",
+    "email": "이메일",
+    "password": "비밀번호",
+    "rememberMe": "로그인 유지",
+    "forgotPassword": "비밀번호를 잊으셨나요?",
+    "dontHaveAccount": "계정이 없으신가요?",
+    "alreadyHaveAccount": "이미 계정이 있으신가요?",
+    "orLoginWith": "또는 다음으로 로그인",
+    "google": "Google",
+    "apple": "Apple",
+    "logInToAccess": "계정에 액세스하려면 로그인하세요"
+  },
+  "dashboard": {
+    "hello": "안녕하세요, {{name}}님",
+    "weekLabel": "{{week}}주차",
+    "periodPhase": "생리 기간",
+    "fertileWindow": "배란기"
+  },
+  "categories": {
+    "title": "카테고리",
+    "sexAndSexDrive": "성생활과 성욕",
+    "didntHaveSex": "성관계 없음",
+    "protectedSex": "피임함",
+    "unprotectedSex": "피임 안 함",
+    "highSexDrive": "성욕 높음",
+    "lowSexDrive": "성욕 낮음",
+    "masturbations": "자위"
+  },
+  "mood": {
+    "title": "기분",
+    "happy": "행복",
+    "energetic": "활기참",
+    "calm": "차분함",
+    "frisky": "활발함",
+    "moodSwings": "감정 기복",
+    "irritated": "짜증남",
+    "sad": "슬픔",
+    "anxious": "불안",
+    "depressed": "우울",
+    "feelingGuilty": "죄책감",
+    "confused": "혼란",
+    "apply": "적용"
+  },
+  "poop": {
+    "recordTitle": "배변 기록",
+    "bristolType": "브리스톨 대변 척도",
+    "color": "색상",
+    "feeling": "어떻게 느끼셨나요?",
+    "notes": "메모 (선택사항)",
+    "save": "기록 저장",
+    "cancel": "취소",
+    "easy": "쉬움",
+    "normal": "보통",
+    "painful": "힘듦",
+    "incomplete": "불완전"
+  },
+  "bristol": {
+    "type1": "딱딱한 덩어리",
+    "type2": "소시지 모양이지만 덩어리",
+    "type3": "소시지 모양에 금",
+    "type4": "부드럽고 매끄러움",
+    "type5": "부드러운 덩어리",
+    "type6": "흐물흐물한 조각",
+    "type7": "물 같음"
+  },
+  "common": {
+    "save": "저장",
+    "cancel": "취소",
+    "delete": "삭제",
+    "edit": "편집",
+    "search": "검색",
+    "loading": "로딩 중...",
+    "error": "오류",
+    "success": "성공"
+  }
+}
